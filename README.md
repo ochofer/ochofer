@@ -2,9 +2,13 @@ Quantitative researcher in Amsterdam. PhD in Politics and International Studies 
 
 ### Public work
 
-**[optimal-vs-naive-diversification](https://github.com/ochofer/optimal-vs-naive-diversification).** A replication of DeMiguel, Garlappi and Uppal (2009) on Ken French's data, and the choice of covariance estimator under a long-only index-tracking mandate on 49 industries from 1979 to 2026, comparing five estimators on realised tracking error.
+**[optimal-vs-naive-diversification](https://github.com/ochofer/optimal-vs-naive-diversification).** Replicates DeMiguel, Garlappi and Uppal (2009): 29 of the 30 Sharpe ratios tested are within 0.03 of the published values, and all 26 turnover figures of the portfolios that trade are within 25 per cent. It then asks the paper's question under an index mandate on Ken French's 49 US industries. Applying the mandate's tilt without an optimiser realises 105.6 basis points a year of tracking error, 14.7 to 25.9 more than the optimised portfolios with the same tilt, each difference statistically significant at the 5 per cent level after Holm's correction.
 
-[Dashboard ↗](https://www.carlohofer.com/optimal-vs-naive-diversification/dashboard/B-P_dashboard.html) · [Note (PDF) ↗](https://www.carlohofer.com/optimal-vs-naive-diversification/note/B-P_note_2026-10.pdf) · [Project page ↗](https://www.carlohofer.com/projects/optimal-vs-naive-diversification/)
+[Dashboard ↗](https://www.carlohofer.com/optimal-vs-naive-diversification/dashboard/) · [Note (PDF) ↗](https://www.carlohofer.com/optimal-vs-naive-diversification/note/optimal-vs-naive-diversification_note_2026-11.pdf) · [Project page ↗](https://www.carlohofer.com/projects/optimal-vs-naive-diversification/)
+
+**[risk-models-for-index-tracking](https://github.com/ochofer/risk-models-for-index-tracking).** Runs a long-only index-tracking mandate on Ken French's 49 US industries from 1979 to 2026 with six covariance estimators. The factor and principal-component models realise 7 to 9 basis points a year more tracking error than the sample covariance's 84.7, each difference statistically significant at the 5 per cent level after Holm's correction. On minimum-variance portfolios, by which Dom, Howard, Jansen and Lohre (2025) judge estimators, the same two models realise 0.95 to 1.58 percentage points a year more volatility when weights may be negative, and within 0.06 points of the sample covariance when they may not.
+
+[Dashboard ↗](https://www.carlohofer.com/risk-models-for-index-tracking/dashboard/) · [Note (PDF) ↗](https://www.carlohofer.com/risk-models-for-index-tracking/note/risk-models-for-index-tracking_note_2026-11.pdf) · [Project page ↗](https://www.carlohofer.com/projects/risk-models-for-index-tracking/)
 
 **[paper1-hazard-exposure-data](https://github.com/ochofer/paper1-hazard-exposure-data).** An ownership graph linking 328 ownership entities in the US and developed Europe, 302 of them listed companies with a price series, to 5,115 asset holdings, built from Global Energy Monitor's free tracker.
 
@@ -12,7 +16,7 @@ It carries a measurement note on the data underneath it: of 19 apparent ownershi
 
 One return test was specified and set aside before it ran, on a power calculation published in the repository. A second was run under a rule written in the header of its script, and the measurement note reports it.
 
-[Note (PDF) ↗](https://github.com/ochofer/paper1-hazard-exposure-data/releases/download/note-v1.4/what-a-vintage-difference-measures.pdf) · [Project page ↗](https://www.carlohofer.com/projects/climate-risk-equity-signal/)
+[Note (PDF) ↗](https://github.com/ochofer/paper1-hazard-exposure-data/releases/latest/download/what-a-vintage-difference-measures.pdf) · [Project page ↗](https://www.carlohofer.com/projects/climate-risk-equity-signal/)
 
 **[volatility-managed-portfolios](https://github.com/ochofer/volatility-managed-portfolios).** Volatility estimation and position sizing on Ken French's equity factors, replicating Moreira and Muir (2017) and the real-time critique of Cederburg, O'Doherty, Wang and Yan (2020).
 
