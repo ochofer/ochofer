@@ -20,7 +20,7 @@ One return test was specified and set aside before it ran, on a power calculatio
 
 **[volatility-managed-portfolios](https://github.com/ochofer/volatility-managed-portfolios).** Volatility estimation and position sizing on Ken French's equity factors, replicating Moreira and Muir (2017) and the real-time critique of Cederburg, O'Doherty, Wang and Yan (2020).
 
-[Dashboard ↗](https://www.carlohofer.com/volatility-managed-portfolios/dashboard/B-Q_dashboard.html) · [Note (PDF) ↗](https://www.carlohofer.com/volatility-managed-portfolios/note/B-Q_note_2026-11.pdf) · [Project page ↗](https://www.carlohofer.com/projects/volatility-managed-portfolios/)
+[Dashboard ↗](https://www.carlohofer.com/volatility-managed-portfolios/dashboard/) · [Note (PDF) ↗](https://www.carlohofer.com/volatility-managed-portfolios/note/volatility-managed-portfolios_note_2026-11.pdf) · [Project page ↗](https://www.carlohofer.com/projects/volatility-managed-portfolios/)
 
 **[stock-level-tracking](https://github.com/ochofer/stock-level-tracking).** A point-in-time S&P 500 universe from CRSP and Compustat, a long-only mandate held close to its cap-weighted benchmark, and an attribution of its active return by sector.
 
