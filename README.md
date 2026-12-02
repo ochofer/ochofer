@@ -22,15 +22,15 @@ One return test was specified and set aside before it ran, on a power calculatio
 
 [Dashboard ↗](https://www.carlohofer.com/volatility-managed-portfolios/dashboard/) · [Note (PDF) ↗](https://www.carlohofer.com/volatility-managed-portfolios/note/volatility-managed-portfolios_note_2026-11.pdf) · [Project page ↗](https://www.carlohofer.com/projects/volatility-managed-portfolios/)
 
-**[stock-level-tracking](https://github.com/ochofer/stock-level-tracking).** A point-in-time S&P 500 universe from CRSP and Compustat, a long-only mandate held close to its cap-weighted benchmark, and an attribution of its active return by sector.
+**[stock-level-tracking](https://github.com/ochofer/stock-level-tracking).** A point-in-time S&P 500 universe from CRSP and Compustat, a long-only mandate held close to its cap-weighted benchmark, and a performance attribution of its active return by sector.
 
 [Dashboard ↗](https://www.carlohofer.com/stock-level-tracking/dashboard/) · [Note (PDF) ↗](https://www.carlohofer.com/stock-level-tracking/note/stock-level-tracking_note_2026-11.pdf) · [Project page ↗](https://www.carlohofer.com/projects/stock-level-tracking/)
 
-**[ml-return-prediction-backtest-overfitting](https://github.com/ochofer/ml-return-prediction-backtest-overfitting).** Machine learning and return forecasting on the S&P 500's members: six models from least squares to a neural network, out of sample from 2006 to 2024, following the method of Gu, Kelly and Xiu (2020), with the best result corrected for overfitting. In build: its findings are stated when the study is complete.
+**[ml-return-prediction-backtest-overfitting](https://github.com/ochofer/ml-return-prediction-backtest-overfitting).** Machine learning and return forecasting on the S&P 500's members: six models from least squares to a neural network, out of sample from 2006 to 2024, following the method of Gu, Kelly and Xiu (2020), with the highest Sharpe ratio among the portfolios built from these forecasts corrected for overfitting, that is, for having tried many versions and kept the one with the highest. In build: its findings are stated when the study is complete.
 
 [Project page ↗](https://www.carlohofer.com/projects/ml-return-prediction-backtest-overfitting/)
 
-**[rules-based-portfolio](https://github.com/ochofer/rules-based-portfolio).** Runs a real-money portfolio under rules published before the first trade, with every later change dated in the repository: two UCITS ETFs at 70/30, a monthly cycle with pre-trade checks, look-through exposure and ex-ante risk on a public dashboard.
+**[rules-based-portfolio](https://github.com/ochofer/rules-based-portfolio).** Runs a real-money portfolio under rules published before the first trade, with every later change dated in the repository: two UCITS ETFs at 70/30, a monthly cycle with each rule checked before the trades, and a public dashboard with the look-through of both ETFs and the estimated risk.
 
 [Dashboard ↗](https://www.carlohofer.com/rules-based-portfolio/) · [Project page ↗](https://www.carlohofer.com/projects/rules-based-portfolio/)
 
